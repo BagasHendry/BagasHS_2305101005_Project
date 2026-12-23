@@ -9,7 +9,7 @@ Aplikasi mobile Android berbasis Flutter dan Firebase untuk membantu mahasiswa d
 - **Kelas:** 7B
 - **Program Studi:** Teknik Informatika
 - **Mata Kuliah:** Pemrograman Mobile
-- **Tahun Akademik:** 2026/2027
+- **Tahun Akademik:** 2026/2027 *(sementara, sesuaikan dengan tahun akademik resmi mata kuliah)*
 
 ## Deskripsi Proyek
 

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "467280270302",
+    "project_id": "jadwal-f1092",
+    "storage_bucket": "jadwal-f1092.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:467280270302:android:e2108b202fb9664e64434f",
+        "android_client_info": {
+          "package_name": "com.example.jadwal_kuliah_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJRycDOFLvTgWtrX7yw86xffW0usLT0s0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
